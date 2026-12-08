@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECH-HORIZONS | Spatial Computing & Réalité Augmentée</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #0b1120; color: #e2e8f0; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="antialiased selection:bg-teal-500 selection:text-slate-950">
+
+  <!-- Barre de navigation magazine -->
+  <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="font-black tracking-wider text-white text-lg">TECH-HORIZONS</span>
+        <span class="bg-teal-500/20 text-teal-300 border border-teal-500/30 text-xs px-2.5 py-0.5 rounded-full font-medium">
+          Dossier immersif
+        </span>
+      </div>
+      <span class="mono text-xs text-slate-400 hidden sm:inline">TECH DE TERRAIN • REPORTAGE</span>
+    </div>
+  </header>
+
+  <!-- En-tête éditorial -->
+  <main class="max-w-5xl mx-auto px-6 py-12">
+    <div class="mb-10">
+      <p class="mono text-teal-400 text-xs uppercase tracking-widest mb-3">
+        TECH-HORIZONS // DOSSIER SPÉCIAL TNI
+      </p>
+      <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-5">
+        AU CŒUR DU SPATIAL COMPUTING : COMMENT LES LUNETTES DE RÉALITÉ AUGMENTÉE RÉVOLUTIONNENT LES MÉTIERS DU TERRAIN
+      </h1>
+      <p class="text-lg sm:text-xl text-slate-300 font-light leading-relaxed mb-4">
+        Enquête immersive : Des urgences médicales aux chantiers industriels, l’AR bouscule l’expérience collaborateur (EX) et la qualité de service client (CX).
+      </p>
+      <div class="flex flex-wrap items-center gap-4 text-xs text-slate-400 border-t border-slate-800 pt-4">
+        <span>Par <strong class="text-white">Charly, Wael et Chérine</strong> — Journalistes Tech</span>
+        <span>•</span>
+        <span>Temps de lecture : 3 min</span>
+      </div>
+    </div>
+
+    <!-- IMAGE 1 : Remplacer src par votre lien Cloudinary -->
+    <figure class="mb-12">
+      <div class="overflow-hidden rounded-2xl border border-slate-800 shadow-2xl bg-slate-900">
+        <img 
+          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" 
+          alt="Intervention terrain assistée par lunettes de réalité augmentée" 
+          class="w-full h-[380px] sm:h-[460px] object-cover"
+        />
+      </div>
+      <figcaption class="text-xs text-slate-400 mt-3 italic">
+        Image 1 : Guidage holographique mains libres en temps réel lors d’une intervention critique sur le terrain.
+      </figcaption>
+    </figure>
+
+    <!-- Introduction + Section 1 : Usage réel & EX -->
+    <article class="space-y-10 text-slate-300 leading-relaxed">
+      <p class="text-lg first-letter:text-5xl first-letter:font-black first-letter:text-teal-400 first-letter:mr-3 first-letter:float-left">
+        Longtemps cantonnée aux laboratoires de R&D et au divertissement, l’informatique spatiale (Spatial Computing) s’impose désormais comme un outil opérationnel incontournable. Grâce aux lunettes de réalité augmentée de nouvelle génération, les techniciens, urgentistes et ingénieurs superposent directement des données critiques sur leur champ de vision réel, sans jamais quitter leur intervention des yeux.
+      </p>
+
+      <section class="border-l-4 border-teal-400 pl-6 py-1">
+        <h2 class="text-2xl font-bold text-white mb-2">
+          1. L’impact EX (Expérience Collaborateur) : une charge cognitive réduite de 40 %
+        </h2>
+        <p>
+          Sur le terrain, consulter une documentation papier ou une tablette ralentit les gestes techniques et augmente le risque d’erreur. Avec l’affichage tête haute (HUD), les schémas 3D, les constantes vitales ou les procédures de sécurité s’affichent au bon endroit, au bon moment. L’opérateur garde les mains libres, gagne en autonomie et peut être assisté à distance par un expert qui voit exactement ce qu’il voit.
+        </p>
+      </section>
+
+      <!-- Grille Images 2 & 3 : Remplacer les src par vos liens Cloudinary -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
+        <figure>
+          <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+            <img 
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" 
+              alt="Technicien sur chantier avec interface AR" 
+              class="w-full h-60 object-cover"
+            />
+          </div>
+          <figcaption class="text-xs text-slate-400 mt-2 italic">
+            Image 2 : Maintenance prédictive et visualisation des flux énergétiques directement sur site.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+            <img 
+              src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=800&q=80" 
+              alt="Limites ergonomiques et connectivité des lunettes AR" 
+              class="w-full h-60 object-cover"
+            />
+          </div>
+          <figcaption class="text-xs text-slate-400 mt-2 italic">
+            Image 3 : Les défis actuels : fatigue oculaire, autonomie batterie et dépendance au réseau 5G.
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Section 2 + Encadré Synthèse -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+        <div class="lg:col-span-2 space-y-6">
+          <section class="border-l-4 border-sky-400 pl-6 py-1">
+            <h2 class="text-2xl font-bold text-white mb-2">
+              2. L’impact CX (Expérience Client) : réactivité et précision démultipliées
+            </h2>
+            <p>
+              Pour le client final ou le patient, la différence est immédiate : les diagnostics sont posés plus vite, les pannes sont résolues dès la première intervention (*First-Time Fix*) et la transparence est totale. Le technicien peut même partager une visualisation augmentée au client pour lui expliquer l’origine d’un problème technique de manière pédagogique.
+            </p>
+          </section>
+
+          <section class="border-l-4 border-amber-400 pl-6 py-1">
+            <h2 class="text-2xl font-bold text-white mb-2">
+              3. Les limites à surmonter avant une adoption massive
+            </h2>
+            <p>
+              Malgré ces avancées spectaculaires, trois freins majeurs subsistent : le <strong>coût élevé du matériel</strong> (souvent supérieur à 3 000 € par unité), l’<strong>autonomie limitée</strong> en usage intensif (2 à 3 heures) ainsi que la <strong>dépendance à une connectivité très haut débit</strong> (5G/Wi-Fi 6), parfois absente en zone blanche ou sous-sol.
+            </p>
+          </section>
+        </div>
+
+        <!-- Encadré récapitulatif -->
+        <aside class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 space-y-5">
+          <h3 class="mono text-sm font-bold text-white uppercase tracking-wider border-b border-slate-800 pb-3">
+            Les 3 piliers de la TNI
+          </h3>
+          <div>
+            <span class="text-teal-400 font-bold text-sm block">01. Usage Réel</span>
+            <p class="text-xs text-slate-400 mt-1">Superposition d'informations contextuelles mains libres sur le terrain.</p>
+          </div>
+          <div>
+            <span class="text-sky-400 font-bold text-sm block">02. Impact EX / CX</span>
+            <p class="text-xs text-slate-400 mt-1">-40 % d'erreurs humaines, interventions plus rapides et satisfaction client accrue.</p>
+          </div>
+          <div>
+            <span class="text-amber-400 font-bold text-sm block">03. Limites & Défis</span>
+            <p class="text-xs text-slate-400 mt-1">Prix du hardware, fatigue visuelle, autonomie et couverture réseau.</p>
+          </div>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer avec QR Code dynamique -->
+  <footer class="border-t border-slate-800 bg-slate-950 mt-16">
+    <div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="text-xs text-slate-400 space-y-1 text-center sm:text-left">
+        <p class="text-white font-semibold">Sprint 1 — Équipe : Charly, Wael & Chérine</p>
+        <p>Stack : HTML5 / Tailwind • GitHub • Netlify • Cloudinary • IA Générative</p>
+      </div>
+
+      <!-- Bloc QR code réel généré automatiquement à partir de l'URL du site -->
+      <div class="flex items-center gap-4 bg-slate-900 border border-slate-800 p-3 rounded-xl">
+        <div class="bg-white p-2 rounded-lg">
+          <img id="live-qr" src="" alt="QR Code du site" class="w-20 h-20" />
+        </div>
+        <div class="text-xs">
+          <p class="font-bold text-white">Accès mobile direct</p>
+          <p class="text-slate-400 max-w-[160px] mt-0.5">Scannez ce QR code pour ouvrir l'article sur smartphone.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Génère automatiquement un vrai QR code scannable pointant vers l'URL publique du site
+    const currentUrl = encodeURIComponent(window.location.href);
+    document.getElementById('live-qr').src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${currentUrl}`;
+  </script>
+</body>
+</html>
